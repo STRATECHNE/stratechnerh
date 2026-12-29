@@ -180,7 +180,7 @@ function ui(){
   const b=ensureBar(),mine=S.queue.filter(q=>q.uid===S.uid).length;
   document.body.classList.toggle('agv-offline',S.offline);
   document.body.classList.toggle('agv-syncing',S.syncing);
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content',S.offline?'#7c2d12':'#092c1d');
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content',S.offline?'#7c2d12':'#0f1d35');
   const rej=S.rejected.length?` <button type="button" data-agv="rejected">Ver ${S.rejected.length} recusado${S.rejected.length>1?'s':''}</button>`:'';
   let html='',cls='';
   if(S.offline){cls='off';html=`<strong>● MODO OFFLINE</strong><span>Os lançamentos ficam salvos neste aparelho e serão enviados quando a internet voltar.</span><em>${mine} aguardando envio</em><button type="button" data-agv="retry">Verificar conexão</button>${rej}`;}
