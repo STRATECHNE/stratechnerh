@@ -1,0 +1,14 @@
+{
+  "name": "stratechne-rh",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-11",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  // Sem ID de propósito: no primeiro deploy a Cloudflare cria um banco e uma pasta de arquivos novos, só deste sistema.
+  "d1_databases": [{ "binding": "DB" }],
+  "r2_buckets": [{ "binding": "FILES" }]
+}
