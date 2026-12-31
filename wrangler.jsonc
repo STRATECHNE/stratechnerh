@@ -10,5 +10,7 @@
   },
   // Sem ID de propósito: no primeiro deploy a Cloudflare cria um banco e uma pasta de arquivos novos, só deste sistema.
   "d1_databases": [{ "binding": "DB" }],
-  "r2_buckets": [{ "binding": "FILES" }]
+  "r2_buckets": [{ "binding": "FILES" }],
+  // Vazio de propósito: a prévia dos pull requests não recebe o banco nem os arquivos reais.
+  "previews": {}
 }
